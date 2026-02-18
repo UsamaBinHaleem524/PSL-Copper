@@ -24,9 +24,9 @@ function Hero() {
             <span>Industrial Grade</span>
           </div>
         </div>
-        <button className="cta-button animate-bounce">
-          Get Yours Today
-        </button>
+        <a href="tel:+923366988520" className="cta-button animate-bounce">
+          Call Now: +92336 698 8520
+        </a>
       </div>
       <div className="hero-bg-animation"></div>
     </section>

@@ -10,16 +10,8 @@ function CTASection() {
           <div className="contact-card">
             <div className="contact-icon">📞</div>
             <h3>Call Us</h3>
-            <a href="tel:+923001234567" className="contact-link">
-              +92 300 123 4567
-            </a>
-          </div>
-
-          <div className="contact-card">
-            <div className="contact-icon">📧</div>
-            <h3>Email Us</h3>
-            <a href="mailto:info@pslcopper.com" className="contact-link">
-              info@pslcopper.com
+            <a href="tel:+923366988520" className="contact-link">
+              +92336 698 8520
             </a>
           </div>
 
@@ -32,9 +24,6 @@ function CTASection() {
           </div>
         </div>
 
-        <div className="cta-button-wrapper">
-          <button className="cta-button-large">Request a Quote</button>
-        </div>
       </div>
     </section>
   )

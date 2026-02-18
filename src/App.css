@@ -198,6 +198,8 @@
   cursor: pointer;
   transition: all 0.3s ease;
   box-shadow: 0 10px 30px rgba(184, 115, 51, 0.3);
+  text-decoration: none;
+  display: inline-block;
 }
 
 .cta-button:hover {
@@ -510,6 +512,8 @@ a.contact-link:hover {
   box-shadow: 0 10px 30px rgba(184, 115, 51, 0.4);
   position: relative;
   overflow: hidden;
+  text-decoration: none;
+  display: inline-block;
 }
 
 .cta-button-large::before {
